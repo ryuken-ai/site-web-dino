@@ -1,0 +1,294 @@
+/* Configuration Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Variables CSS pour les couleurs médicales chaleureuses */
+:root {
+  /* Couleurs principales - tons médicaux chaleureux */
+  --color-primary: #2563eb; /* Bleu médical professionnel */
+  --color-primary-light: #3b82f6;
+  --color-primary-dark: #1d4ed8;
+  
+  /* Couleurs secondaires - tons verts apaisants */
+  --color-secondary: #059669; /* Vert médical apaisant */
+  --color-secondary-light: #10b981;
+  --color-secondary-dark: #047857;
+  
+  /* Couleurs d'accent - tons chauds et accueillants */
+  --color-accent: #f59e0b; /* Orange chaleureux */
+  --color-accent-light: #fbbf24;
+  --color-accent-dark: #d97706;
+  
+  /* Couleurs neutres - tons doux et professionnels */
+  --color-neutral-50: #f8fafc;
+  --color-neutral-100: #f1f5f9;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-300: #cbd5e1;
+  --color-neutral-400: #94a3b8;
+  --color-neutral-500: #64748b;
+  --color-neutral-600: #475569;
+  --color-neutral-700: #334155;
+  --color-neutral-800: #1e293b;
+  --color-neutral-900: #0f172a;
+  
+  /* Couleurs spéciales pour le contexte médical */
+  --color-success: #22c55e; /* Vert succès */
+  --color-warning: #f59e0b; /* Orange attention */
+  --color-error: #ef4444; /* Rouge erreur */
+  --color-info: #3b82f6; /* Bleu information */
+  
+  /* Ombres douces et professionnelles */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  
+  /* Rayons de bordure pour un design moderne */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+/* Configuration de base pour le body */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-inter text-neutral-700 bg-neutral-50 antialiased;
+    line-height: 1.6;
+  }
+  
+  /* Typographie hiérarchique avec Playfair Display pour les titres */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-playfair font-semibold text-neutral-800 leading-tight;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl;
+  }
+  
+  h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl;
+  }
+  
+  h4 {
+    @apply text-xl md:text-2xl lg:text-3xl;
+  }
+  
+  h5 {
+    @apply text-lg md:text-xl lg:text-2xl;
+  }
+  
+  h6 {
+    @apply text-base md:text-lg lg:text-xl;
+  }
+  
+  /* Paragraphes et texte courant */
+  p {
+    @apply text-base md:text-lg leading-relaxed mb-4;
+  }
+  
+  /* Liens avec style médical professionnel */
+  a {
+    @apply text-primary hover:text-primary-dark transition-colors duration-200;
+  }
+  
+  /* Boutons de base */
+  .btn {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary-dark focus:ring-primary;
+  }
+  
+  .btn-secondary {
+    @apply bg-secondary text-white hover:bg-secondary-dark focus:ring-secondary;
+  }
+  
+  .btn-accent {
+    @apply bg-accent text-white hover:bg-accent-dark focus:ring-accent;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-white focus:ring-primary;
+  }
+}
+
+/* Composants utilitaires */
+@layer components {
+  /* Container responsive avec padding adaptatif */
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  /* Section avec espacement vertical */
+  .section {
+    @apply py-16 md:py-20 lg:py-24;
+  }
+  
+  /* Carte avec ombre douce */
+  .card {
+    @apply bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300;
+  }
+  
+  /* Gradient de fond médical */
+  .bg-medical-gradient {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  }
+  
+  /* Animation de fade-in */
+  .fade-in {
+    @apply opacity-0 translate-y-4 transition-all duration-700 ease-out;
+  }
+  
+  .fade-in.active {
+    @apply opacity-100 translate-y-0;
+  }
+  
+  /* Animation de slide-in depuis la gauche */
+  .slide-in-left {
+    @apply opacity-0 -translate-x-8 transition-all duration-700 ease-out;
+  }
+  
+  .slide-in-left.active {
+    @apply opacity-100 translate-x-0;
+  }
+  
+  /* Animation de slide-in depuis la droite */
+  .slide-in-right {
+    @apply opacity-0 translate-x-8 transition-all duration-700 ease-out;
+  }
+  
+  .slide-in-right.active {
+    @apply opacity-100 translate-x-0;
+  }
+  
+  /* Animation de scale-in */
+  .scale-in {
+    @apply opacity-0 scale-95 transition-all duration-500 ease-out;
+  }
+  
+  .scale-in.active {
+    @apply opacity-100 scale-100;
+  }
+}
+
+/* Utilitaires personnalisés */
+@layer utilities {
+  /* Couleurs personnalisées */
+  .text-primary {
+    color: var(--color-primary);
+  }
+  
+  .text-secondary {
+    color: var(--color-secondary);
+  }
+  
+  .text-accent {
+    color: var(--color-accent);
+  }
+  
+  .bg-primary {
+    background-color: var(--color-primary);
+  }
+  
+  .bg-secondary {
+    background-color: var(--color-secondary);
+  }
+  
+  .bg-accent {
+    background-color: var(--color-accent);
+  }
+  
+  /* Ombres personnalisées */
+  .shadow-medical {
+    box-shadow: var(--shadow-lg);
+  }
+  
+  /* Bordures arrondies personnalisées */
+  .rounded-medical {
+    border-radius: var(--radius-xl);
+  }
+}
+
+/* Animations personnalisées pour les éléments interactifs */
+@keyframes pulse-soft {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Styles pour le carrousel */
+.carousel-container {
+  @apply relative overflow-hidden rounded-2xl;
+}
+
+.carousel-slide {
+  @apply transition-transform duration-500 ease-in-out;
+}
+
+/* Styles pour les formulaires */
+.form-input {
+  @apply w-full px-4 py-3 border border-neutral-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200;
+}
+
+.form-textarea {
+  @apply w-full px-4 py-3 border border-neutral-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200 resize-vertical min-h-[120px];
+}
+
+.form-label {
+  @apply block text-sm font-medium text-neutral-700 mb-2;
+}
+
+/* Responsive design pour mobile */
+@media (max-width: 640px) {
+  .container-custom {
+    @apply px-4;
+  }
+  
+  .section {
+    @apply py-12;
+  }
+  
+  h1 {
+    @apply text-3xl;
+  }
+  
+  h2 {
+    @apply text-2xl;
+  }
+  
+  h3 {
+    @apply text-xl;
+  }
+}
