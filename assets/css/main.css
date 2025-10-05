@@ -3,22 +3,22 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Variables CSS pour les couleurs médicales chaleureuses */
+/* Variables CSS pour une palette plus vive et moderne */
 :root {
-  /* Couleurs principales - tons médicaux chaleureux */
-  --color-primary: #2563eb; /* Bleu médical professionnel */
+  /* Couleurs principales */
+  --color-primary: #2563eb; /* Bleu vif */
   --color-primary-light: #3b82f6;
   --color-primary-dark: #1d4ed8;
   
-  /* Couleurs secondaires - tons verts apaisants */
-  --color-secondary: #059669; /* Vert médical apaisant */
-  --color-secondary-light: #10b981;
-  --color-secondary-dark: #047857;
+  /* Secondaire émeraude */
+  --color-secondary: #10b981;
+  --color-secondary-light: #a7f3d0;
+  --color-secondary-dark: #059669;
   
-  /* Couleurs d'accent - tons chauds et accueillants */
-  --color-accent: #f59e0b; /* Orange chaleureux */
-  --color-accent-light: #fbbf24;
-  --color-accent-dark: #d97706;
+  /* Accent corail */
+  --color-accent: #f97316;
+  --color-accent-light: #fb923c;
+  --color-accent-dark: #ea580c;
   
   /* Couleurs neutres - tons doux et professionnels */
   --color-neutral-50: #f8fafc;
@@ -108,19 +108,19 @@
   }
   
   .btn-primary {
-    @apply bg-primary text-white hover:bg-primary-dark focus:ring-primary;
+    @apply bg-primary text-white hover:bg-primary-dark focus:ring-[var(--color-primary)];
   }
   
   .btn-secondary {
-    @apply bg-secondary text-white hover:bg-secondary-dark focus:ring-secondary;
+    @apply bg-secondary text-white hover:bg-secondary-dark focus:ring-[var(--color-secondary)];
   }
   
   .btn-accent {
-    @apply bg-accent text-white hover:bg-accent-dark focus:ring-accent;
+    @apply bg-accent text-white hover:bg-accent-dark focus:ring-[var(--color-accent)];
   }
   
   .btn-outline {
-    @apply border-2 border-primary text-primary hover:bg-primary hover:text-white focus:ring-primary;
+    @apply border-2 border-primary text-primary hover:bg-primary hover:text-white focus:ring-[var(--color-primary)];
   }
 }
 
@@ -209,6 +209,35 @@
   .bg-accent {
     background-color: var(--color-accent);
   }
+
+  /* Bordures personnalisées */
+  .border-primary {
+    border-color: var(--color-primary);
+  }
+  .border-primary-light {
+    border-color: var(--color-primary-light);
+  }
+  .border-primary-dark {
+    border-color: var(--color-primary-dark);
+  }
+  .border-secondary {
+    border-color: var(--color-secondary);
+  }
+  .border-secondary-light {
+    border-color: var(--color-secondary-light);
+  }
+  .border-secondary-dark {
+    border-color: var(--color-secondary-dark);
+  }
+  .border-accent {
+    border-color: var(--color-accent);
+  }
+  .border-accent-light {
+    border-color: var(--color-accent-light);
+  }
+  .border-accent-dark {
+    border-color: var(--color-accent-dark);
+  }
   
   /* Ombres personnalisées */
   .shadow-medical {
@@ -259,11 +288,11 @@
 
 /* Styles pour les formulaires */
 .form-input {
-  @apply w-full px-4 py-3 border border-neutral-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200;
+  @apply w-full px-4 py-3 border border-neutral-300 rounded-lg focus:ring-2 focus:ring-[var(--color-primary)] focus:border-transparent transition-all duration-200;
 }
 
 .form-textarea {
-  @apply w-full px-4 py-3 border border-neutral-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-200 resize-vertical min-h-[120px];
+  @apply w-full px-4 py-3 border border-neutral-300 rounded-lg focus:ring-2 focus:ring-[var(--color-primary)] focus:border-transparent transition-all duration-200 resize-y min-h-[120px];
 }
 
 .form-label {

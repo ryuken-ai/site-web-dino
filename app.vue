@@ -21,9 +21,9 @@ useHead({
 
 // Configuration des meta tags par défaut
 useSeoMeta({
-  title: 'Cabinet d\'Ostéopathie Grenoble',
-  description: 'Cabinet d\'ostéopathie à Grenoble. Consultations pour adultes, enfants et nourrissons.',
-  ogSiteName: 'Cabinet d\'Ostéopathie Grenoble',
+  title: 'Léna Déshautel - ostéopathe à Meylan',
+  description: 'Cabinet d\'ostéopathie à Meylan. Consultations pour adultes, enfants et nourrissons.',
+  ogSiteName: 'Cabinet d\'Ostéopathie Meylan',
   ogType: 'website',
   ogLocale: 'fr_FR'
 })

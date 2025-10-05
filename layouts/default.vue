@@ -1,86 +1,51 @@
 <template>
   <div class="min-h-screen flex flex-col">
-    <!-- Navigation moderne -->
-    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-lg border-b border-gray-100 transition-all duration-300">
+    <!-- Navigation style centrée avec logo -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-neutral-100 transition-all duration-300">
       <div class="container-custom">
-        <div class="flex items-center justify-between h-20">
-          <!-- Logo simplifié -->
-          <NuxtLink to="/" class="flex items-center space-x-3 group">
-            <div class="hidden sm:block">
-              <h1 class="font-playfair text-2xl font-bold bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent group-hover:scale-105 transition-transform duration-300">
-                Ostéopathe Grenoble
-              </h1>
-              <p class="text-xs text-gray-500 -mt-1">Cabinet médical</p>
-            </div>
-            <div class="sm:hidden">
-              <h1 class="font-playfair text-xl font-bold bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
-                Ostéopathe Grenoble
-              </h1>
-            </div>
-          </NuxtLink>
-
-          <!-- Menu desktop moderne -->
-          <div class="hidden md:flex items-center space-x-1">
-            <NuxtLink 
-              to="/" 
-              class="nav-link px-4 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium relative group"
-            >
-              <span class="relative z-10">Accueil</span>
-              <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-green-600 rounded-lg opacity-0 group-hover:opacity-10 transition-opacity duration-200"></div>
-            </NuxtLink>
-            <NuxtLink 
-              to="/services" 
-              class="nav-link px-4 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium relative group"
-            >
-              <span class="relative z-10">Services</span>
-              <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-green-600 rounded-lg opacity-0 group-hover:opacity-10 transition-opacity duration-200"></div>
-            </NuxtLink>
-            <NuxtLink 
-              to="/a-propos" 
-              class="nav-link px-4 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium relative group"
-            >
-              <span class="relative z-10">À propos</span>
-              <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-green-600 rounded-lg opacity-0 group-hover:opacity-10 transition-opacity duration-200"></div>
-            </NuxtLink>
-            <NuxtLink 
-              to="/contact" 
-              class="nav-link px-4 py-2 rounded-lg text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium relative group"
-            >
-              <span class="relative z-10">Contact</span>
-              <div class="absolute inset-0 bg-gradient-to-r from-blue-600 to-green-600 rounded-lg opacity-0 group-hover:opacity-10 transition-opacity duration-200"></div>
-            </NuxtLink>
-            
-            <!-- Bouton de rendez-vous moderne -->
-            <a 
-              href="https://www.doctolib.fr" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="ml-4 px-6 py-3 bg-gradient-to-r from-blue-600 to-green-600 text-white rounded-xl font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300 flex items-center space-x-2"
-            >
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 002 2v12a2 2 0 002 2z" />
-              </svg>
-              <span>Rendez-vous</span>
-            </a>
+        <!-- Desktop: 3 colonnes avec logo centré -->
+        <div class="hidden md:grid grid-cols-3 items-center h-20">
+          <!-- Groupe gauche -->
+          <div class="flex items-center justify-start space-x-6">
+            <NuxtLink to="/" class="nav-link px-1 py-2 uppercase tracking-wide text-sm text-neutral-600 hover:text-neutral-900">Accueil</NuxtLink>
+            <NuxtLink to="/services" class="nav-link px-1 py-2 uppercase tracking-wide text-sm text-neutral-600 hover:text-neutral-900">Services</NuxtLink>
           </div>
-
-          <!-- Bouton menu mobile moderne -->
+          <!-- Logo centré -->
+          <div class="flex items-center justify-center">
+            <NuxtLink to="/" class="inline-flex items-center">
+              <img src="~/assets/img/logo_sans_texte.png" alt="Logo Léna Déshautel" class="w-20 h-20 rounded-full">
+            </NuxtLink>
+          </div>
+          <!-- Groupe droit -->
+          <div class="flex items-center justify-end space-x-6">
+            <NuxtLink to="/a-propos" class="nav-link px-1 py-2 uppercase tracking-wide text-sm text-neutral-600 hover:text-neutral-900">À propos</NuxtLink>
+            <NuxtLink to="/contact" class="nav-link px-1 py-2 uppercase tracking-wide text-sm text-neutral-600 hover:text-neutral-900">Contact</NuxtLink>
+          </div>
+        </div>
+        
+        <!-- Mobile: logo + burger -->
+        <div class="md:hidden flex items-center justify-between h-16">
+          <NuxtLink to="/" class="inline-flex items-center">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-medical-gradient shadow-medical">
+              <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c-2.8 2.1-4.5 4.9-5 8.4-.6 4.1 2.2 7.6 5 9.6 2.8-2 5.6-5.5 5-9.6-.5-3.5-2.2-6.3-5-8.4z"/></svg>
+            </span>
+          </NuxtLink>
           <button 
             @click="toggleMobileMenu"
-            class="md:hidden p-3 rounded-xl hover:bg-gray-100 transition-colors duration-200 relative"
-            :class="{ 'bg-gray-100': isMobileMenuOpen }"
+            class="p-3 rounded-xl hover:bg-neutral-100 transition-colors duration-200 relative"
+            :class="{ 'bg-neutral-100': isMobileMenuOpen }"
           >
             <div class="w-6 h-6 flex flex-col justify-center items-center">
               <span 
-                class="block w-6 h-0.5 bg-gray-600 transition-all duration-300"
+                class="block w-6 h-0.5 bg-neutral-600 transition-all duration-300"
                 :class="{ 'rotate-45 translate-y-1.5': isMobileMenuOpen }"
               ></span>
               <span 
-                class="block w-6 h-0.5 bg-gray-600 mt-1 transition-all duration-300"
+                class="block w-6 h-0.5 bg-neutral-600 mt-1 transition-all duration-300"
                 :class="{ 'opacity-0': isMobileMenuOpen }"
               ></span>
               <span 
-                class="block w-6 h-0.5 bg-gray-600 mt-1 transition-all duration-300"
+                class="block w-6 h-0.5 bg-neutral-600 mt-1 transition-all duration-300"
                 :class="{ '-rotate-45 -translate-y-1.5': isMobileMenuOpen }"
               ></span>
             </div>
@@ -88,16 +53,16 @@
         </div>
       </div>
 
-      <!-- Menu mobile moderne -->
+      <!-- Menu mobile -->
       <div 
         v-if="isMobileMenuOpen" 
-        class="md:hidden bg-white/95 backdrop-blur-md border-t border-gray-100 shadow-lg"
+        class="md:hidden bg-white/95 backdrop-blur-md border-t border-neutral-100 shadow-lg"
       >
         <div class="container-custom py-6">
           <div class="flex flex-col space-y-4">
             <NuxtLink 
               to="/" 
-              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium"
+              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-neutral-700 hover:text-primary hover:bg-secondary-light/40 transition-all duration-200 font-medium uppercase tracking-wide"
               @click="closeMobileMenu"
             >
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -108,7 +73,7 @@
             
             <NuxtLink 
               to="/services" 
-              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium"
+              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-neutral-700 hover:text-primary hover:bg-secondary-light/40 transition-all duration-200 font-medium uppercase tracking-wide"
               @click="closeMobileMenu"
             >
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -119,7 +84,7 @@
             
             <NuxtLink 
               to="/a-propos" 
-              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium"
+              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-neutral-700 hover:text-primary hover:bg-secondary-light/40 transition-all duration-200 font-medium uppercase tracking-wide"
               @click="closeMobileMenu"
             >
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -130,7 +95,7 @@
             
             <NuxtLink 
               to="/contact" 
-              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-gray-700 hover:text-blue-600 hover:bg-blue-50 transition-all duration-200 font-medium"
+              class="flex items-center space-x-3 px-4 py-3 rounded-xl text-neutral-700 hover:text-primary hover:bg-secondary-light/40 transition-all duration-200 font-medium uppercase tracking-wide"
               @click="closeMobileMenu"
             >
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -138,20 +103,6 @@
               </svg>
               <span>Contact</span>
             </NuxtLink>
-            
-            <!-- Bouton de rendez-vous mobile -->
-            <a 
-              href="https://www.doctolib.fr" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              class="flex items-center justify-center space-x-3 px-6 py-4 bg-gradient-to-r from-blue-600 to-green-600 text-white rounded-xl font-semibold hover:shadow-lg transition-all duration-300 mt-4"
-              @click="closeMobileMenu"
-            >
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 002 2v12a2 2 0 002 2z" />
-              </svg>
-              <span>Prendre rendez-vous</span>
-            </a>
           </div>
         </div>
       </div>
@@ -163,18 +114,18 @@
     </main>
     
     <!-- Footer moderne -->
-    <footer class="bg-gradient-to-r from-gray-800 to-gray-900 text-white py-12">
+    <footer class="bg-gradient-to-r from-neutral-800 to-neutral-900 text-white py-12">
       <div class="container-custom">
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <!-- Logo et description -->
           <div class="text-center md:text-left">
             <div class="flex items-center justify-center md:justify-start space-x-3 mb-4">
-              <div class="w-10 h-10 bg-gradient-to-br from-blue-600 to-green-600 rounded-xl flex items-center justify-center">
+              <div class="w-10 h-10 bg-medical-gradient rounded-xl flex items-center justify-center">
                 <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                 </svg>
               </div>
-              <h3 class="font-playfair text-xl font-bold">Ostéopathe Grenoble</h3>
+              <h3 class="font-playfair text-xl font-bold">Ostéopathe Meylan</h3>
             </div>
             <p class="text-gray-300 max-w-sm">
               Votre bien-être est notre priorité. Cabinet d'ostéopathie moderne au cœur de Grenoble.
@@ -196,17 +147,17 @@
           <div class="text-center md:text-left">
             <h4 class="text-lg font-semibold mb-4">Contact</h4>
             <div class="space-y-2 text-gray-300">
-              <p>123 Avenue de la République</p>
-              <p>38000 Grenoble</p>
-              <a href="tel:+33476123456" class="block hover:text-white transition-colors duration-200">04 76 12 34 56</a>
-              <a href="mailto:contact@osteopathe-grenoble.fr" class="block hover:text-white transition-colors duration-200">contact@osteopathe-grenoble.fr</a>
+              <p>25 Chemin de Chaumetière</p>
+              <p>38240 Meylan</p>
+              <a href="tel:+33617456807" class="block hover:text-white transition-colors duration-200">06 17 45 68 07</a>
+              <a href="mailto:deshautel.osteo@gmail.com" class="block hover:text-white transition-colors duration-200">deshautel.osteo@gmail.com</a>
             </div>
           </div>
         </div>
         
         <!-- Copyright -->
-        <div class="border-t border-gray-700 pt-8 text-center">
-          <p class="text-gray-300">&copy; 2024 Cabinet d'Ostéopathie Grenoble. Tous droits réservés.</p>
+        <div class="border-t border-neutral-700 pt-8 text-center">
+          <p class="text-neutral-300">&copy; {{ currentYear }} Cabinet d'Ostéopathie Meylan. Tous droits réservés.</p>
         </div>
       </div>
     </footer>
@@ -216,6 +167,8 @@
 <script setup lang="ts">
 // État du menu mobile
 const isMobileMenuOpen = ref(false)
+
+const currentYear = new Date().getFullYear()
 
 // Fonctions pour gérer le menu mobile
 const toggleMobileMenu = () => {
@@ -234,12 +187,20 @@ watch(() => route.path, () => {
 </script>
 
 <style scoped>
-/* Styles du layout moderne */
-.nav-link.router-link-active {
-  @apply text-blue-600 bg-blue-50;
+/* Styles d'état actif avec soulignement discret */
+.nav-link {
+  position: relative;
 }
-
-.nav-link.router-link-active .absolute {
-  @apply opacity-10;
+.nav-link.router-link-active {
+  color: var(--color-primary);
+}
+.nav-link.router-link-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: var(--color-primary);
 }
 </style>

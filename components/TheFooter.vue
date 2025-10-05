@@ -81,8 +81,8 @@
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
               <div>
-                <p class="text-neutral-300">123 Avenue de la République</p>
-                <p class="text-neutral-300">38000 Grenoble</p>
+                <p class="text-neutral-300">25 Chemin de Chaumetière</p>
+                <p class="text-neutral-300">38240 Meylan</p>
               </div>
             </div>
             
@@ -91,8 +91,8 @@
               <svg class="w-5 h-5 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
-              <a href="tel:+33476123456" class="footer-link">
-                04 76 12 34 56
+              <a href="tel:+33617456807" class="footer-link">
+                06 17 45 68 07
               </a>
             </div>
             
@@ -101,8 +101,8 @@
               <svg class="w-5 h-5 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
-              <a href="mailto:contact@osteopathe-grenoble.fr" class="footer-link">
-                contact@osteopathe-grenoble.fr
+              <a href="mailto:deshautel.osteo@gmail.com" class="footer-link">
+                deshautel.osteo@gmail.com
               </a>
             </div>
             
@@ -186,7 +186,7 @@
       <div class="container-custom py-6">
         <div class="flex flex-col md:flex-row items-center justify-between space-y-2 md:space-y-0">
           <p class="text-sm text-neutral-400">
-            © {{ currentYear }} Cabinet d'Ostéopathie Grenoble. Tous droits réservés.
+            © {{ currentYear }} Cabinet d'Ostéopathie Meylan. Tous droits réservés.
           </p>
           <div class="flex items-center space-x-6 text-sm">
             <NuxtLink to="/mentions-legales" class="footer-link">

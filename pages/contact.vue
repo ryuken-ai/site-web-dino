@@ -45,11 +45,9 @@
                 </div>
                 <div>
                   <h3 class="font-semibold text-neutral-800 mb-2">Adresse du cabinet</h3>
-                  <p class="text-neutral-600">123 Avenue de la République</p>
-                  <p class="text-neutral-600">38000 Grenoble</p>
-                  <p class="text-sm text-neutral-500 mt-2">
-                    Proche du tramway A et B, arrêt République
-                  </p>
+                  <p class="text-neutral-600">25 Chemin de Chaumetière</p>
+                  <p class="text-neutral-600">38240 Meylan</p>
+    
                 </div>
               </div>
             </div>
@@ -64,12 +62,9 @@
                 </div>
                 <div>
                   <h3 class="font-semibold text-neutral-800 mb-2">Téléphone</h3>
-                  <a href="tel:+33476123456" class="text-secondary hover:text-secondary-dark font-medium">
-                    04 76 12 34 56
+                  <a href="tel:+33617456807" class="text-secondary hover:text-secondary-dark font-medium">
+                    06 17 45 68 07
                   </a>
-                  <p class="text-sm text-neutral-500 mt-2">
-                    Du lundi au vendredi de 8h à 19h
-                  </p>
                 </div>
               </div>
             </div>
@@ -84,8 +79,8 @@
                 </div>
                 <div>
                   <h3 class="font-semibold text-neutral-800 mb-2">Email</h3>
-                  <a href="mailto:contact@osteopathe-grenoble.fr" class="text-accent hover:text-accent-dark font-medium">
-                    contact@osteopathe-grenoble.fr
+                  <a href="mailto:deshautel.osteo@gmail.com" class="text-accent hover:text-accent-dark font-medium">
+                    deshautel.osteo@gmail.com
                   </a>
                   <p class="text-sm text-neutral-500 mt-2">
                     Réponse sous 24h en moyenne
@@ -107,7 +102,7 @@
                   <div class="space-y-2">
                     <div class="flex justify-between items-center">
                       <span class="text-neutral-600">Lundi - Vendredi</span>
-                      <span class="font-medium text-neutral-800">8h00 - 19h00</span>
+                      <span class="font-medium text-neutral-800">9h00 - 20h00</span>
                     </div>
                     <div class="flex justify-between items-center">
                       <span class="text-neutral-600">Samedi</span>
@@ -148,7 +143,7 @@
               
               <!-- Bouton Doctolib -->
               <a 
-                href="https://www.doctolib.fr" 
+                href="https://www.doctolib.fr/osteopathe/meylan/lena-deshautel" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 class="btn btn-primary w-full justify-center text-lg py-4 hover:scale-105 transition-transform duration-200"
@@ -286,7 +281,7 @@
                     v-model="form.consent"
                     type="checkbox" 
                     required
-                    class="mt-1 w-4 h-4 text-primary border-neutral-300 rounded focus:ring-primary"
+                    class="mt-1 w-4 h-4 text-primary border-neutral-300 rounded focus:ring-[var(--color-primary)]"
                   >
                   <label for="consent" class="text-sm text-neutral-600">
                     J'accepte que mes données personnelles soient utilisées pour traiter ma demande. 
@@ -346,19 +341,16 @@
         </div>
         
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <!-- Carte (placeholder) -->
+          <!-- Carte interactive Google Maps -->
           <div class="lg:col-span-2 scale-in" :class="{ 'active': isVisible.map }">
-            <div class="card p-4 h-96">
-              <div class="w-full h-full bg-neutral-200 rounded-lg flex items-center justify-center">
-                <div class="text-center">
-                  <svg class="w-16 h-16 text-neutral-400 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
-                  <p class="text-neutral-600">Carte interactive</p>
-                  <p class="text-sm text-neutral-500">123 Avenue de la République, 38000 Grenoble</p>
-                </div>
-              </div>
+            <div class="card p-2 h-96">
+              <iframe
+                title="Carte - Cabinet d'Ostéopathie Meylan"
+                class="w-full h-full rounded-lg border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=25%20Chemin%20de%20Chaumeti%C3%A8re%2C%2038240%20Meylan&t=&z=16&ie=UTF8&iwloc=&output=embed">
+              </iframe>
             </div>
           </div>
           
@@ -375,8 +367,8 @@
                   </div>
                   <div>
                     <h3 class="font-semibold text-neutral-800 mb-2">Transport en commun</h3>
-                    <p class="text-sm text-neutral-600 mb-2">Tramway A et B</p>
-                    <p class="text-sm text-neutral-500">Arrêt République (2 min à pied)</p>
+                    <p class="text-sm text-neutral-600 mb-2"> Bus - Faculté de Pharmacie (ligne 13)</p>
+                    <p class="text-sm text-neutral-500">    Bus - Saint-Jean Bosco (ligne 42)</p>
                   </div>
                 </div>
               </div>
@@ -392,26 +384,12 @@
                   <div>
                     <h3 class="font-semibold text-neutral-800 mb-2">Parking</h3>
                     <p class="text-sm text-neutral-600 mb-2">Places gratuites dans la rue</p>
-                    <p class="text-sm text-neutral-500">Parking République (payant)</p>
                   </div>
                 </div>
               </div>
               
               <!-- Accessibilité -->
-              <div class="card p-6">
-                <div class="flex items-start space-x-4">
-                  <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
-                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 class="font-semibold text-neutral-800 mb-2">Accessibilité</h3>
-                    <p class="text-sm text-neutral-600 mb-2">Cabinet accessible PMR</p>
-                    <p class="text-sm text-neutral-500">Ascenseur disponible</p>
-                  </div>
-                </div>
-              </div>
+
             </div>
           </div>
         </div>
@@ -423,11 +401,11 @@
 <script setup lang="ts">
 // Configuration SEO pour la page de contact
 useSeoMeta({
-  title: 'Contact - Ostéopathe Grenoble | Prendre rendez-vous',
-  description: 'Contactez notre cabinet d\'ostéopathie à Grenoble. Prise de rendez-vous en ligne sur Doctolib. Adresse, horaires et informations pratiques.',
-  keywords: 'contact ostéopathe Grenoble, rendez-vous ostéopathe, cabinet ostéopathie Grenoble, Doctolib',
-  ogTitle: 'Contact - Ostéopathe Grenoble',
-  ogDescription: 'Contactez notre cabinet d\'ostéopathie à Grenoble. Prise de rendez-vous en ligne.',
+  title: 'Contact - Ostéopathe Meylan | Prendre rendez-vous',
+  description: 'Contactez notre cabinet d\'ostéopathie à Meylan. Prise de rendez-vous en ligne sur Doctolib. Adresse, horaires et informations pratiques.',
+  keywords: 'contact ostéopathe Meylan, rendez-vous ostéopathe, cabinet ostéopathie Meylan, Doctolib',
+  ogTitle: 'Contact - Ostéopathe Meylan',
+  ogDescription: 'Contactez notre cabinet d\'ostéopathie à Meylan. Prise de rendez-vous en ligne.',
 })
 
 // État du formulaire

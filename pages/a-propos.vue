@@ -1,7 +1,7 @@
 <template>
   <div>
     <!-- Section Hero -->
-    <section class="section bg-gradient-to-br from-green-600 to-blue-600 text-white">
+    <section class="section bg-medical-gradient text-white">
       <div class="container-custom text-center">
         <h1 class="font-playfair text-4xl md:text-5xl font-bold mb-6">
           À Propos
@@ -19,23 +19,25 @@
           <!-- Photo et informations -->
           <div class="text-center lg:text-left">
             <div class="relative inline-block">
-              <div class="w-80 h-80 bg-gradient-to-br from-blue-100 to-green-100 rounded-full flex items-center justify-center mx-auto lg:mx-0 mb-8">
-                <svg class="w-32 h-32 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                </svg>
+              <div class="w-80 h-80 bg-secondary-light rounded-full flex items-center justify-center mx-auto lg:mx-0 mb-8">
+                <img 
+                src="assets/img/img3.jpg" 
+                alt="Portrait de Léna Déshautel, ostéopathe à Meylan" 
+                class="w-80 h-80 rounded-full object-cover shadow-lg"
+              >
               </div>
               <!-- Badge certifications -->
               <div class="absolute -bottom-4 left-1/2 transform -translate-x-1/2 lg:left-0 lg:transform-none">
                 <div class="bg-white rounded-xl p-4 shadow-lg border">
                   <div class="flex items-center space-x-3">
-                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
-                      <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <div class="w-12 h-12 bg-secondary-light rounded-full flex items-center justify-center">
+                      <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                       </svg>
                     </div>
                     <div>
-                      <p class="font-semibold text-gray-800">Dr. Marie Dubois</p>
-                      <p class="text-sm text-gray-600">Ostéopathe D.O.</p>
+                      <p class="font-semibold text-neutral-800">Léna Déshautel</p>
+                      <p class="text-sm text-neutral-600">Ostéopathe D.O. </p>
                     </div>
                   </div>
                 </div>
@@ -45,65 +47,66 @@
           
           <!-- Contenu textuel -->
           <div class="mt-8 lg:mt-0">
-            <div class="inline-flex items-center px-4 py-2 bg-blue-100 text-blue-600 rounded-full text-sm font-medium mb-6">
+            <div class="inline-flex items-center px-4 py-2 bg-secondary-light text-primary rounded-full text-sm font-medium mb-6">
               <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
               </svg>
               Votre praticienne
             </div>
             
-            <h2 class="font-playfair text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+            <h2 class="font-playfair text-3xl md:text-4xl font-bold text-neutral-800 mb-6">
               Une approche humaine et professionnelle
             </h2>
             
-            <p class="text-lg text-gray-600 mb-6 leading-relaxed">
-              Diplômée en ostéopathie depuis plus de 8 ans, je vous accueille dans mon cabinet 
-              situé au cœur de Grenoble. Ma passion pour cette discipline m'a menée à me 
-              spécialiser dans plusieurs domaines pour vous offrir des soins adaptés à vos besoins.
+            <p class="text-lg text-neutral-600 mb-6 leading-relaxed">
+              Diplômée du CEESO Lyon, je propose une prise en charge personnalisée et adaptée aux besoins de chacun.
+              Ma formation complète de cinq années, enrichie par des stages en milieu hospitalier et sportif, me permet d’accompagner les patients à tous les âges de la vie, du nourrisson au senior.
+              Titulaire également d’une Licence STAPS en Activité Physique Adaptée et Santé, je suis à même de conseiller sur la pratique sportive, la prévention des blessures et la rééducation fonctionnelle.
             </p>
             
-            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+            <p class="text-lg text-neutral-600 mb-8 leading-relaxed">
               Mon approche se base sur l'écoute, la bienveillance et l'expertise technique. 
               Chaque patient est unique, c'est pourquoi je personnalise chaque traitement 
               en fonction de votre histoire, vos symptômes et vos objectifs de santé.
+              
             </p>
             
             <!-- Spécialisations -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div class="flex items-center space-x-3">
-                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
-                  <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-8 h-8 bg-secondary-light rounded-full flex items-center justify-center">
+                  <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                   </svg>
                 </div>
-                <span class="text-gray-700">Ostéopathie structurelle</span>
+                <span class="text-neutral-700">Ostéopathie structurelle</span>
               </div>
               
               <div class="flex items-center space-x-3">
-                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
-                  <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-8 h-8 bg-secondary-light rounded-full flex items-center justify-center">
+                  <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                   </svg>
                 </div>
-                <span class="text-gray-700">Ostéopathie pédiatrique</span>
+                <span class="text-neutral-700">Ostéopathie pédiatrique</span>
               </div>
               
               <div class="flex items-center space-x-3">
-                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
-                  <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-8 h-8 bg-secondary-light rounded-full flex items-center justify-center">
+                  <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                   </svg>
                 </div>
-                <span class="text-gray-700">Ostéopathie crânienne</span>
+                <span class="text-neutral-700">Ostéopathie fonctionnelle</span>
               </div>
               
               <div class="flex items-center space-x-3">
-                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
-                  <svg class="w-4 h-4 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-8 h-8 bg-secondary-light rounded-full flex items-center justify-center">
+                  <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                   </svg>
                 </div>
-                <span class="text-gray-700">Suivi de grossesse</span>
+                <span class="text-neutral-700">Suivi de grossesse</span>
               </div>
             </div>
           </div>
@@ -135,8 +138,8 @@
             <h3 class="text-xl font-bold text-gray-800 mb-3">
               Diplôme d'Ostéopathe D.O.
             </h3>
-            <p class="text-gray-600 mb-2">École Supérieure d'Ostéopathie</p>
-            <p class="text-sm text-gray-500">2016 - Formation de 5 ans</p>
+            <p class="text-gray-600 mb-2">CEESO Lyon, école internationale d'ostéopathie</p>
+            <p class="text-sm text-gray-500">2025</p>
           </div>
           
           <!-- Spécialisation pédiatrique -->
@@ -149,8 +152,6 @@
             <h3 class="text-xl font-bold text-gray-800 mb-3">
               Spécialisation Pédiatrique
             </h3>
-            <p class="text-gray-600 mb-2">Formation post-graduée</p>
-            <p class="text-sm text-gray-500">2018 - 200h de formation</p>
           </div>
           
           <!-- Certification ARS -->
@@ -164,7 +165,7 @@
               Agréée ARS
             </h3>
             <p class="text-gray-600 mb-2">Agence Régionale de Santé</p>
-            <p class="text-sm text-gray-500">N° ADELI : 38xxxxxxxx</p>
+            <p class="text-sm text-gray-500">N° RPPS : 10111491287</p>
           </div>
         </div>
       </div>
@@ -199,7 +200,7 @@
                 </svg>
               </div>
               <h3 class="text-lg font-bold text-gray-800 mb-3">
-                Approche holistique
+                Approche globale
               </h3>
               <p class="text-gray-600">
                 Prise en compte de la globalité de la personne : corps, esprit et environnement.
@@ -227,10 +228,10 @@
                 </svg>
               </div>
               <h3 class="text-lg font-bold text-gray-800 mb-3">
-                Techniques douces
+                Education thérapeutique
               </h3>
               <p class="text-gray-600">
-                Utilisation de techniques manuelles respectueuses et adaptées à chaque patient.
+                Conseils adaptés aux besoins du patient et autonomisation du patient
               </p>
             </div>
           </div>
@@ -242,8 +243,8 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: 'À propos - Dr. Marie Dubois, Ostéopathe D.O. à Grenoble',
-  description: 'Découvrez Dr. Marie Dubois, ostéopathe D.O. diplômée à Grenoble. Formation, spécialisations et approche thérapeutique.',
+  title: 'À propos - Ostéopathe D.O. à Meylan',
+  description: 'Découvrez notre ostéopathe D.O. à Meylan. Formation, spécialisations et approche thérapeutique.',
 })
 </script>
 

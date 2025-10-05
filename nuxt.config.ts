@@ -17,17 +17,34 @@ export default defineNuxtConfig({
       htmlAttrs: {
         lang: 'fr'
       },
-      title: 'Ostéopathe Grenoble - Cabinet d\'Ostéopathie',
+      // Titre optimisé pour Meylan et Grenoble
+      title: 'Léna Déshautel - Ostéopathe à Meylan, proche de Grenoble',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
-        { name: 'description', content: 'Cabinet d\'ostéopathie à Grenoble. Consultations pour adultes, enfants et nourrissons. Prise de rendez-vous en ligne.' },
-        { name: 'keywords', content: 'ostéopathe, Grenoble, ostéopathie, mal de dos, consultation, rendez-vous' },
-        { name: 'author', content: 'Cabinet d\'Ostéopathie Grenoble' },
+        // Description claire et incitative, incluant les deux villes
+        { 
+          name: 'description', 
+          content: 'Cabinet d\'ostéopathie de Léna Déshautel à Meylan. Consultations pour adultes, sportifs et nourrissons. Proche de Grenoble. Prise de rendez-vous en ligne.' 
+        },
+        // Les keywords sont moins importants pour Google, mais ne font pas de mal
+        { 
+          name: 'keywords', 
+          content: 'ostéopathe meylan, ostéopathe grenoble, ostéopathie, mal de dos, consultation, cabinet ostéopathie, léna déshautel'
+        },
+        // Personnalisez l'auteur
+        { name: 'author', content: 'Léna Déshautel' },
+  
+        // --- Balises Open Graph (pour le partage sur les réseaux sociaux) ---
         { property: 'og:type', content: 'website' },
-        { property: 'og:title', content: 'Ostéopathe Grenoble - Cabinet d\'Ostéopathie' },
-        { property: 'og:description', content: 'Cabinet d\'ostéopathie à Grenoble. Consultations pour adultes, enfants et nourrissons.' },
-        { property: 'og:locale', content: 'fr_FR' }
+        { property: 'og:locale', content: 'fr_FR' },
+        // Titre cohérent avec le titre principal
+        { property: 'og:title', content: 'Léna Déshautel - Ostéopathe à Meylan | Cabinet d\'Ostéopathie' },
+        // Description cohérente
+        { property: 'og:description', content: 'Cabinet d\'ostéopathie à Meylan, proche de Grenoble. Consultations pour adultes, sportifs et nourrissons.' },
+        // IMPORTANT: Ajoutez une URL et une image pour des partages plus attractifs
+        // { property: 'og:url', content: 'https://www.votre-site-web.fr' },
+        // { property: 'og:image', content: 'https://www.votre-site-web.fr/image-partage-reseaux.jpg' },
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }
@@ -45,9 +62,9 @@ export default defineNuxtConfig({
   },
 
   // Configuration CSS globale
-  // css: [
-  //   '~/css/main.css'
-  // ],
+  css: [
+    '~/css/main.css'
+  ],
 
   // Configuration des images optimisées
   image: {

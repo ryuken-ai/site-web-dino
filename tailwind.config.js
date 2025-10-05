@@ -189,9 +189,9 @@ module.exports = {
       
       // Configuration des gradients
       backgroundImage: {
-        'medical-gradient': 'linear-gradient(135deg, #3b82f6 0%, #10b981 100%)',
-        'medical-gradient-soft': 'linear-gradient(135deg, #eff6ff 0%, #ecfdf5 100%)',
-        'hero-gradient': 'linear-gradient(135deg, rgba(59, 130, 246, 0.9) 0%, rgba(16, 185, 129, 0.9) 100%)',
+        'tw-medical-gradient': 'linear-gradient(135deg, #3b82f6 0%, #10b981 100%)',
+        'tw-medical-gradient-soft': 'linear-gradient(135deg, #eff6ff 0%, #ecfdf5 100%)',
+        'tw-hero-gradient': 'linear-gradient(135deg, rgba(59, 130, 246, 0.9) 0%, rgba(16, 185, 129, 0.9) 100%)',
       },
     },
   },
