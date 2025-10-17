@@ -165,14 +165,14 @@
               </a>
             </div>
           </div>
-          <div class="animate-slide-in-right hidden lg:block">
-            <NuxtImg 
-              src="/assets/img/manip3.jpeg"
-              alt="Intérieur du cabinet d'ostéopathie à Meylan"
-              class="rounded-2xl shadow-xl w-full h-auto object-cover aspect-square"
-              loading="lazy"
-            />
-          </div>
+         <div class="animate-slide-in-right">
+          <img 
+            src="/assets/img/manip3.jpeg"
+            alt="Intérieur du cabinet d'ostéopathie à Meylan"
+            class="rounded-2xl shadow-xl w-full h-auto object-cover aspect-square"
+            loading="lazy"
+          />
+        </div>
           <!-- Statistiques animées -->
      
         </div>
