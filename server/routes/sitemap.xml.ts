@@ -28,18 +28,6 @@ export default defineEventHandler(async (event) => {
       changefreq: 'monthly',
       priority: '0.9',
       lastmod: currentDate
-    },
-    {
-      url: '/mentions-legales',
-      changefreq: 'yearly',
-      priority: '0.3',
-      lastmod: currentDate
-    },
-    {
-      url: '/politique-confidentialite',
-      changefreq: 'yearly',
-      priority: '0.3',
-      lastmod: currentDate
     }
   ]
   

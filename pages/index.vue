@@ -166,11 +166,12 @@
             </div>
           </div>
           <div class="animate-slide-in-right hidden lg:block">
-            <img 
-              src="assets/img/manip3.jpeg" 
-              alt="Intérieur du cabinet d'ostéopathie à Meylan" 
+            <NuxtImg 
+              src="/assets/img/manip3.jpeg"
+              alt="Intérieur du cabinet d'ostéopathie à Meylan"
               class="rounded-2xl shadow-xl w-full h-auto object-cover aspect-square"
-            >
+              loading="lazy"
+            />
           </div>
           <!-- Statistiques animées -->
      
@@ -271,9 +272,9 @@
 <script setup lang="ts">
 // Configuration SEO pour la page d'accueil
 useSeoMeta({
-  title: ' Léna Déshautel - Ostéopathe Grenoble - Cabinet d\'Ostéopathie | Rendez-vous en ligne',
-  description: 'Cabinet d\'ostéopathie à Grenoble. Consultations pour adultes, enfants et nourrissons. Ostéopathe D.O. diplômé. Prise de rendez-vous en ligne sur Doctolib.',
-  keywords: 'ostéopathe Grenoble, ostéopathie, mal de dos, consultation ostéopathe, rendez-vous ostéopathe Grenoble',
+  title: 'Ostéopathe Meylan - Léna Déshautel | Cabinet (proche Grenoble)',
+  description: "Cabinet d'ostéopathie à Meylan (proche Grenoble). Léna Déshautel, ostéopathe D.O. Soins pour adultes, enfants, nourrissons. Prenez rendez-vous en ligne.",
+  keywords: 'ostéopathe Grenoble, ostéopathie, mal de dos, consultation ostéopathe, rendez-vous ostéopathe Grenoble, rendez-vous ostéopathe Meylan,  douleur. bloqué du dos, Ostéopathe Meylan',
 })
 
 // Données du carrousel

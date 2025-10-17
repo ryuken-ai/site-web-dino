@@ -85,8 +85,8 @@
 
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Services - Ostéopathe Grenoble',
-  description: 'Découvrez nos services d\'ostéopathie à Grenoble : consultations adultes, pédiatriques, troubles musculo-squelettiques.',
+title: 'Services et Tarifs - Ostéopathe Meylan | Léna Déshautel',
+  description: 'Découvrez les services et tarifs de votre ostéopathe à Meylan (proche Grenoble) : consultation adulte, pédiatrique (nourrisson), suivi de grossesse. Tarif : 60€.'
 })
 </script>
 

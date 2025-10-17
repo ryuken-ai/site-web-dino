@@ -8,14 +8,15 @@ Sitemap: https://osteopathe-grenoble.fr/sitemap.xml
 Disallow: /admin/
 Disallow: /.nuxt/
 Disallow: /api/
+Disallow: /mentions-legales
+Disallow: /politique-confidentialite
 
 # Allow important pages
 Allow: /
 Allow: /services
 Allow: /a-propos
 Allow: /contact
-Allow: /mentions-legales
-Allow: /politique-confidentialite
+
 
 # Crawl delay
 Crawl-delay: 1

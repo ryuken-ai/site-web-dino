@@ -4,13 +4,7 @@
       <div class="flex items-center justify-between h-16 md:h-20">
         <!-- Logo et nom du cabinet -->
         <NuxtLink to="/" class="flex items-center space-x-3 group">
-          <div class="w-10 h-10 md:w-12 md:h-12 bg-medical-gradient rounded-full flex items-center justify-center group-hover:scale-105 transition-transform duration-200">
-            <svg class="w-6 h-6 md:w-7 md:h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <!-- Icône médicale stylisée -->
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-            </svg>
-          </div>
-     
+          <img src="~/assets/img/logo_sans_texte.png" alt="Logo" class="w-10 h-10 md:w-12 md:h-12 rounded-full bg-white object-cover group-hover:scale-105 transition-transform duration-200" />
         </NuxtLink>
 
         <!-- Menu desktop -->

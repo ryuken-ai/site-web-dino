@@ -26,9 +26,7 @@
         <!-- Mobile: logo + burger -->
         <div class="md:hidden flex items-center justify-between h-16">
           <NuxtLink to="/" class="inline-flex items-center">
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-medical-gradient shadow-medical">
-              <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c-2.8 2.1-4.5 4.9-5 8.4-.6 4.1 2.2 7.6 5 9.6 2.8-2 5.6-5.5 5-9.6-.5-3.5-2.2-6.3-5-8.4z"/></svg>
-            </span>
+            <img src="assets/img/logo_sans_texte.png" alt="Logo" class="w-8 h-8 rounded-full bg-white object-cover" />
           </NuxtLink>
           <button 
             @click="toggleMobileMenu"
@@ -125,7 +123,7 @@
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                 </svg>
               </div>
-              <h3 class="font-playfair text-xl font-bold">Ostéopathe Meylan</h3>
+              <h3 class="font-playfair text-xl font-bold text-white">Ostéopathe Meylan</h3>
             </div>
             <p class="text-gray-300 max-w-sm">
               Votre bien-être est notre priorité. Cabinet d'ostéopathie moderne au cœur de Grenoble.
@@ -134,7 +132,7 @@
           
           <!-- Liens rapides -->
           <div class="text-center md:text-left">
-            <h4 class="text-lg font-semibold mb-4">Liens rapides</h4>
+            <h4 class="text-lg font-semibold mb-4 text-white">Liens rapides</h4>
             <div class="space-y-2">
               <NuxtLink to="/" class="block text-gray-300 hover:text-white transition-colors duration-200">Accueil</NuxtLink>
               <NuxtLink to="/services" class="block text-gray-300 hover:text-white transition-colors duration-200">Services</NuxtLink>
@@ -145,7 +143,7 @@
           
           <!-- Contact -->
           <div class="text-center md:text-left">
-            <h4 class="text-lg font-semibold mb-4">Contact</h4>
+            <h4 class="text-lg font-semibold mb-4 text-white">Contact</h4>
             <div class="space-y-2 text-gray-300">
               <p>25 Chemin de Chaumetière</p>
               <p>38240 Meylan</p>

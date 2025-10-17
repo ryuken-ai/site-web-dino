@@ -42,9 +42,7 @@ export default defineNuxtConfig({
         { property: 'og:title', content: 'Léna Déshautel - Ostéopathe à Meylan | Cabinet d\'Ostéopathie' },
         // Description cohérente
         { property: 'og:description', content: 'Cabinet d\'ostéopathie à Meylan, proche de Grenoble. Consultations pour adultes, sportifs et nourrissons.' },
-        // IMPORTANT: Ajoutez une URL et une image pour des partages plus attractifs
-        // { property: 'og:url', content: 'https://www.votre-site-web.fr' },
-        // { property: 'og:image', content: 'https://www.votre-site-web.fr/image-partage-reseaux.jpg' },
+
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' }

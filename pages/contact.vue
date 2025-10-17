@@ -12,7 +12,7 @@
           </div>
           
           <h1 class="text-4xl md:text-5xl lg:text-6xl font-playfair font-bold mb-6">
-            Prenez rendez-vous
+            Prendre rendez-vous - Ostéopathe Meylan
           </h1>
           
           <p class="text-xl text-white/90 max-w-3xl mx-auto">
@@ -185,141 +185,6 @@
                 </div>
               </div>
             </div>
-            
-            <!-- Formulaire de contact alternatif -->
-            <div class="card p-8">
-              <h3 class="text-xl font-playfair font-semibold text-neutral-800 mb-6">
-                Ou contactez-nous directement
-              </h3>
-              
-              <form @submit.prevent="submitForm" class="space-y-6">
-                <!-- Nom et Prénom -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div>
-                    <label for="firstName" class="form-label">Prénom *</label>
-                    <input 
-                      id="firstName"
-                      v-model="form.firstName"
-                      type="text" 
-                      required
-                      class="form-input"
-                      placeholder="Votre prénom"
-                    >
-                  </div>
-                  <div>
-                    <label for="lastName" class="form-label">Nom *</label>
-                    <input 
-                      id="lastName"
-                      v-model="form.lastName"
-                      type="text" 
-                      required
-                      class="form-input"
-                      placeholder="Votre nom"
-                    >
-                  </div>
-                </div>
-                
-                <!-- Email et Téléphone -->
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <div>
-                    <label for="email" class="form-label">Email *</label>
-                    <input 
-                      id="email"
-                      v-model="form.email"
-                      type="email" 
-                      required
-                      class="form-input"
-                      placeholder="votre@email.com"
-                    >
-                  </div>
-                  <div>
-                    <label for="phone" class="form-label">Téléphone</label>
-                    <input 
-                      id="phone"
-                      v-model="form.phone"
-                      type="tel" 
-                      class="form-input"
-                      placeholder="06 12 34 56 78"
-                    >
-                  </div>
-                </div>
-                
-                <!-- Sujet -->
-                <div>
-                  <label for="subject" class="form-label">Sujet *</label>
-                  <select 
-                    id="subject"
-                    v-model="form.subject"
-                    required
-                    class="form-input"
-                  >
-                    <option value="">Sélectionnez un sujet</option>
-                    <option value="rdv">Demande de rendez-vous</option>
-                    <option value="info">Demande d'informations</option>
-                    <option value="urgence">Consultation d'urgence</option>
-                    <option value="autre">Autre</option>
-                  </select>
-                </div>
-                
-                <!-- Message -->
-                <div>
-                  <label for="message" class="form-label">Message *</label>
-                  <textarea 
-                    id="message"
-                    v-model="form.message"
-                    required
-                    class="form-textarea"
-                    placeholder="Décrivez votre demande ou vos symptômes..."
-                    rows="5"
-                  ></textarea>
-                </div>
-                
-                <!-- Consentement RGPD -->
-                <div class="flex items-start space-x-3">
-                  <input 
-                    id="consent"
-                    v-model="form.consent"
-                    type="checkbox" 
-                    required
-                    class="mt-1 w-4 h-4 text-primary border-neutral-300 rounded focus:ring-[var(--color-primary)]"
-                  >
-                  <label for="consent" class="text-sm text-neutral-600">
-                    J'accepte que mes données personnelles soient utilisées pour traiter ma demande. 
-                    <NuxtLink to="/politique-confidentialite" class="text-primary hover:underline">
-                      En savoir plus
-                    </NuxtLink>
-                  </label>
-                </div>
-                
-                <!-- Bouton d'envoi -->
-                <button 
-                  type="submit" 
-                  :disabled="isSubmitting"
-                  class="btn btn-primary w-full justify-center"
-                  :class="{ 'opacity-50 cursor-not-allowed': isSubmitting }"
-                >
-                  <svg 
-                    v-if="isSubmitting"
-                    class="w-4 h-4 mr-2 animate-spin" 
-                    fill="none" 
-                    viewBox="0 0 24 24"
-                  >
-                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-                    <path class="opacity-75" fill="currentColor" d="m4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-                  </svg>
-                  <svg 
-                    v-else
-                    class="w-4 h-4 mr-2" 
-                    fill="none" 
-                    stroke="currentColor" 
-                    viewBox="0 0 24 24"
-                  >
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
-                  </svg>
-                  {{ isSubmitting ? 'Envoi en cours...' : 'Envoyer le message' }}
-                </button>
-              </form>
-            </div>
           </div>
         </div>
       </div>
@@ -400,55 +265,6 @@
 
 <script setup lang="ts">
 // Configuration SEO pour la page de contact
-useSeoMeta({
-  title: 'Contact - Ostéopathe Meylan | Prendre rendez-vous',
-  description: 'Contactez notre cabinet d\'ostéopathie à Meylan. Prise de rendez-vous en ligne sur Doctolib. Adresse, horaires et informations pratiques.',
-  keywords: 'contact ostéopathe Meylan, rendez-vous ostéopathe, cabinet ostéopathie Meylan, Doctolib',
-  ogTitle: 'Contact - Ostéopathe Meylan',
-  ogDescription: 'Contactez notre cabinet d\'ostéopathie à Meylan. Prise de rendez-vous en ligne.',
-})
-
-// État du formulaire
-const form = reactive({
-  firstName: '',
-  lastName: '',
-  email: '',
-  phone: '',
-  subject: '',
-  message: '',
-  consent: false
-})
-
-const isSubmitting = ref(false)
-
-// Gestion de la soumission du formulaire
-const submitForm = async () => {
-  isSubmitting.value = true
-  
-  try {
-    // Simulation d'envoi (à remplacer par votre logique d'envoi)
-    await new Promise(resolve => setTimeout(resolve, 2000))
-    
-    // Réinitialiser le formulaire
-    Object.keys(form).forEach(key => {
-      if (typeof form[key as keyof typeof form] === 'boolean') {
-        form[key as keyof typeof form] = false
-      } else {
-        form[key as keyof typeof form] = ''
-      }
-    })
-    
-    // Afficher un message de succès (vous pouvez utiliser une notification)
-    alert('Votre message a été envoyé avec succès ! Nous vous répondrons dans les plus brefs délais.')
-    
-  } catch (error) {
-    console.error('Erreur lors de l\'envoi:', error)
-    alert('Une erreur est survenue lors de l\'envoi. Veuillez réessayer.')
-  } finally {
-    isSubmitting.value = false
-  }
-}
-
 // Gestion de la visibilité des sections pour les animations
 const isVisible = reactive({
   hero: false,
